@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="false"
+    tools:context=".BookingSubmittedActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/submitted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:src="@drawable/submitted"
+            android:contentDescription="@string/booking_submitted" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_alignTop="@id/submitted"
+            android:layout_alignBottom="@id/submitted"
+            android:layout_alignStart="@id/submitted"
+            android:layout_alignEnd="@id/submitted">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/homeNavGuideline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.955" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/bookingsNavGuideline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.955" />
+
+            <Button
+                android:id="@+id/homeNavButton"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/home_nav"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/homeNavGuideline"
+                app:layout_constraintBottom_toBottomOf="@id/homeNavGuideline"
+                app:layout_constraintWidth_percent="0.15"
+                app:layout_constraintHeight_percent="0.063"
+                app:layout_constraintHorizontal_bias="0.33"/>
+
+            <Button
+                android:id="@+id/bookingsNavButton"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/my_bookings_nav"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/bookingsNavGuideline"
+                app:layout_constraintBottom_toBottomOf="@id/bookingsNavGuideline"
+                app:layout_constraintWidth_percent="0.15"
+                app:layout_constraintHeight_percent="0.063"
+                app:layout_constraintHorizontal_bias="0.65"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+</ScrollView>

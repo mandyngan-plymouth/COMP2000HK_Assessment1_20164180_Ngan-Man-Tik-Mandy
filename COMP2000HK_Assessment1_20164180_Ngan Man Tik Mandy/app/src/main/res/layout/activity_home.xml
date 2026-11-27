@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="false"
+    tools:context=".HomeActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/home"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:src="@drawable/home"
+            android:contentDescription="@string/home_screen" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_alignTop="@id/home"
+            android:layout_alignBottom="@id/home"
+            android:layout_alignStart="@id/home"
+            android:layout_alignEnd="@id/home">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/meetingRoomGuideline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.454" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/reserveButtonGuideline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.845" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/bookingsNavGuideline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.955" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/meetingRoomButton"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/meeting_room"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/meetingRoomGuideline"
+                app:layout_constraintBottom_toBottomOf="@id/meetingRoomGuideline"
+                app:layout_constraintHeight_percent="0.176"
+                app:layout_constraintWidth_percent="0.83"
+                app:layout_constraintHorizontal_bias="0.45"/>
+
+            <Button
+                android:id="@+id/reserveButton"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/reserve"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/reserveButtonGuideline"
+                app:layout_constraintBottom_toBottomOf="@id/reserveButtonGuideline"
+                app:layout_constraintWidth_percent="0.835"
+                app:layout_constraintHeight_percent="0.055" />
+
+            <Button
+                android:id="@+id/bookingsNavButton"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/my_bookings_nav"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/bookingsNavGuideline"
+                app:layout_constraintBottom_toBottomOf="@id/bookingsNavGuideline"
+                app:layout_constraintWidth_percent="0.15"
+                app:layout_constraintHeight_percent="0.063"
+                app:layout_constraintHorizontal_bias="0.655"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+</ScrollView>

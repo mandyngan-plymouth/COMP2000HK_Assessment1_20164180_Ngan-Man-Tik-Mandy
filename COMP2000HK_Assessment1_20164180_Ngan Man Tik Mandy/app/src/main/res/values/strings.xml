@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">COMP2000HK_Assessment 1</string>
+    <string name="welcome_screen">Welcome Screen</string>
+    <string name="manager">Manager Button</string>
+    <string name="employee">Employee Button</string>
+    <string name="login_screen">Login Screen</string>
+    <string name="log_in">Log in Button</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forget_password">Forget Password</string>
+    <string name="error_message">Error Message</string>
+    <string name="home_screen">Home Screen</string>
+    <string name="meeting_room">Meeting Room</string>
+    <string name="reserve">Reserve Button</string>
+    <string name="my_bookings_nav">My Bookings Navigator Button</string>
+    <string name="booking_screen">Booking Screen</string>
+    <string name="submit">Submit Button</string>
+    <string name="back">Back Button</string>
+    <string name="booking_submitted">Booking Submitted</string>
+    <string name="home_nav">Home Navigator Button</string>
+    <string name="cancel_screen">Cancel Screen</string>
+    <string name="cancel_done">Cancel Done</string>
+    <string name="cancel">Cancel Butoon</string>
+    <string name="my_bookings_screen">My Bookings Screen</string>
+</resources>
